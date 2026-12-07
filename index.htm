@@ -4,29 +4,126 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
     <title>Document</title>
 </head>
-<body style="background: silver;">
-    <header class="navbar">
-        <div class="logo">
-            <img src="image/divlogo.png" alt="">
+<body>
+<header class="navbar">
+    <div class="logo">
+        <img src="image/divlogo.png" alt="Logo">
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Menyunu aç">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <div class="menu" id="menu">
+        <a href="">Akademiya</a>
+        <a href="">Tədris</a>
+        <a href="">Karyera mərkəzi</a>
+        <a href="">Korporativ</a>
+        <a href="">Əlaqə</a>
+    </div>
+
+    <div class="contact">
+        <i class="fa-brands fa-instagram navbar-icon"></i>
+        <i class="fa-brands fa-tiktok navbar-icon"></i>
+        <i class="fa-brands fa-linkedin navbar-icon"></i>
+        <i class="fa-brands fa-facebook navbar-icon"></i>
+
+
+<div class="language">
+    <button class="language-btn" id="languageBtn">
+        <img src="image/flag.png" id="currentFlag" alt="Azerbaijan">
+        <i class="fa-solid fa-chevron-down"></i>
+    </button>
+
+    <div class="language-menu" id="languageMenu">
+
+        <div class="language-option" data-flag="image/flag.png">
+            <img src="image/flag.png" alt="AZ">
+            Azərbaycan
         </div>
-        <div class="menu">
-             <a href="">Akademiya</a>
-            <a href="">Tədris</a>
-            <a href="">Karyera mərkəzi</a>
-            <a href="">Korporativ</a>
-            <a href="">Əlaqə</a>
+
+        <div class="language-option" data-flag="image/flag2.png">
+            <img src="image/flag2.png" alt="UK">
+            English
         </div>
-        <div class="contact"></div>
-        <div class="btn">
-            <button>Müraciət et</button>
-        </div>
-    </header>
-    <section>
-        <h1></h1>
-        <p></p>
-        <button></button>
-    </section>
+
+    </div>
+</div>
+    </div>
+    <div class="btn">
+        <button>Müraciət et</button>
+    </div>
+</header>
+<div class="container">
+    <h1 id="changingText">
+        Beynəlxalq Sertifikat əlçatmaz ola bilməz.
+    </h1>
+    <p>Pulsuz demo dərs ilə sına</p>
+    <button>Sınaq dərsinə yazıl</button>
+</div>
+<script>
+    const languageBtn = document.getElementById("languageBtn");
+    const languageMenu = document.getElementById("languageMenu");
+    const currentFlag = document.getElementById("currentFlag");
+    const options = document.querySelectorAll(".language-option");
+
+    languageBtn.addEventListener("click", (event) => {
+        event.stopPropagation();
+        languageMenu.classList.toggle("active");
+    });
+
+    options.forEach(option => {
+        option.addEventListener("click", () => {
+            const selectedFlag = option.getAttribute("data-flag");
+
+        currentFlag.src = selectedFlag;
+
+        languageMenu.classList.remove("active");
+     });
+    });
+
+    document.addEventListener("click", (event) => {
+        if (!event.target.closest(".language")) {
+            languageMenu.classList.remove("active");
+        }
+    });
+
+
+
+const changingText = document.getElementById("changingText");
+
+const sentences = [
+    "Beynəlxalq Sertifikat əlçatmaz ola bilməz.",
+    "Dərəcəli Diplom fərqləndirməyə bilməz.",
+    "4000+ məzun yanılmış ola bilməz.",
+    "100% təcrübə zəmanəti təsadüf ola bilməz."
+];
+
+let currentIndex = 0;
+
+setInterval(() => {
+
+    changingText.classList.add("fade-out");
+
+    setTimeout(() => {
+
+        currentIndex++;
+
+        if (currentIndex >= sentences.length) {
+            currentIndex = 0;
+        }
+
+        changingText.textContent = sentences[currentIndex];
+
+        changingText.classList.remove("fade-out");
+
+    }, 500);
+
+}, 3000);
+
+</script>
 </body>
 </html>
