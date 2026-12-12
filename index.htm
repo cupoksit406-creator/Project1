@@ -1,129 +1,485 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
-    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <title>Proqramlaşdırma Kursları - Div Academy</title>
 </head>
+
 <body>
-<header class="navbar">
-    <div class="logo">
-        <img src="image/divlogo.png" alt="Logo">
-    </div>
-
-    <button class="hamburger" id="hamburger" aria-label="Menyunu aç">
-        <i class="fa-solid fa-bars"></i>
-    </button>
-
-    <div class="menu" id="menu">
-        <a href="">Akademiya</a>
-        <a href="">Tədris</a>
-        <a href="">Karyera mərkəzi</a>
-        <a href="">Korporativ</a>
-        <a href="">Əlaqə</a>
-    </div>
-
-    <div class="contact">
-        <i class="fa-brands fa-instagram navbar-icon"></i>
-        <i class="fa-brands fa-tiktok navbar-icon"></i>
-        <i class="fa-brands fa-linkedin navbar-icon"></i>
-        <i class="fa-brands fa-facebook navbar-icon"></i>
-
-
-<div class="language">
-    <button class="language-btn" id="languageBtn">
-        <img src="image/flag.png" id="currentFlag" alt="Azerbaijan">
-        <i class="fa-solid fa-chevron-down"></i>
-    </button>
-
-    <div class="language-menu" id="languageMenu">
-
-        <div class="language-option" data-flag="image/flag.png">
-            <img src="image/flag.png" alt="AZ">
-            Azərbaycan
+    <header class="navbar">
+        <div class="logo">
+            <img src="image/divlogo.png" alt="Logo">
         </div>
 
-        <div class="language-option" data-flag="image/flag2.png">
-            <img src="image/flag2.png" alt="UK">
-            English
+        <button class="hamburger" id="hamburger" aria-label="Menyunu aç">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div class="menu" id="menu">
+            <a href="">Akademiya</a>
+            <a href="">Tədris</a>
+            <a href="">Karyera mərkəzi</a>
+            <a href="">Korporativ</a>
+            <a href="">Əlaqə</a>
         </div>
 
+        <div class="contact">
+            <i class="fa-brands fa-instagram navbar-icon"></i>
+            <i class="fa-brands fa-tiktok navbar-icon"></i>
+            <i class="fa-brands fa-linkedin navbar-icon"></i>
+            <i class="fa-brands fa-facebook navbar-icon"></i>
+
+
+            <div class="language">
+                <button class="language-btn" id="languageBtn">
+                    <img src="image/flag.png" id="currentFlag" alt="Azerbaijan">
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="language-menu" id="languageMenu">
+
+                    <div class="language-option" data-flag="image/flag.png">
+                        <img src="image/flag.png" alt="AZ">
+                        Azərbaycan
+                    </div>
+
+                    <div class="language-option" data-flag="image/flag2.png">
+                        <img src="image/flag2.png" alt="UK">
+                        English
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="btn">
+            <button>Müraciət et</button>
+            <button id="teze-buton">Hesaba Giriş <i class="fa-solid fa-arrow-right-to-bracket"></i></button>
+        </div>
+    </header>
+    <div class="container">
+        <h1 id="changingText">
+            Beynəlxalq Sertifikat əlçatmaz ola bilməz.
+        </h1>
+        <p>Pulsuz demo dərs ilə sına</p>
+        <button>Sınaq dərsinə yazıl</button>
+
+        <img class="banner" src="image/banner.png" alt="">
     </div>
-</div>
+
+    <div class="container2">
+        <div class="title1">
+            <h2>Hansı sahəni öyrənmək</h2>
+        </div>
+        <div class="title2">
+            <h2>ən böyük arzundur?</h2>
+        </div>
     </div>
-    <div class="btn">
-        <button>Müraciət et</button>
+
+    <div class="container3">
+        <section class="task-container">
+            <div class="task-card card-1">
+                <span class="task-time">8 ay, həftədə 3 gün</span>
+                <img src="image/kursicon.png" alt="">
+                <h2>Proqramlaşdırma<br>(fullstack)</h2>
+                <p>HTML, CSS, JS, React, NodeJS,
+                    MongoDB, API, NestJS, Git,
+                    Deployment</p>
+            </div>
+
+            <div class="task-card card-2">
+                <span class="task-time">8 ay, həftədə 3 gün</span>
+                <img src="image/kursicon.png" alt="">
+                <h2>Kibertəhlükəsizlik</h2>
+                <p>Network, Windows/Linux, SIEM,
+                    SOC, Threat Detection, Incident
+                    Response, Firewall və s.</p>
+            </div>
+
+            <div class="task-card card-3">
+                <span class="task-time">8 ay, həftədə 3 gün</span>
+                <img src="image/kursicon.png" alt="">
+                <h2>AI Engineering</h2>
+                <p>Python, Machine Learning, Data,
+                    Pandas, NumPy, TensorFlow,
+                    Computer Vision, NLP, MLOps</p>
+            </div>
+
+            <div class="task-card card-4">
+                <span class="task-time">5 ay, həftədə 2 gün</span>
+                <img src="image/kursicon.png" alt="">
+                <h2>Data Analitika</h2>
+                <p>Excel, SQL, Python, Power BI,
+                    Tableau, Google Sheets, Jupyter,
+                    Pandas, NumPy, PostgreSQL</p>
+            </div>
+
+            <div class="task-card card-5">
+                <span class="task-time">6 ay, həftədə 3 gün</span>
+                <img src="image/kursicon.png" alt="">
+                <h2>Data Science</h2>
+                <p>Python, SQL, NumPy, Pandas,
+                    Matplotlib, TensorFlow / Keras,
+                    YOLO, spaCy / NLP, Tableau</p>
+            </div>
+
+        </section>
+
+        <section class="task-container">
+
+            <div class="task-card card-6">
+                <span class="task-time">4 ay, həftədə 2 gün</span>
+                <img src="image/kursicon.png" alt="">
+                <h2>IT Biznes Analtika</h2>
+
+                <p> Agile,
+                    Jira,
+                    Scrum,
+                    User Stories,
+                    Draw.io,
+                    BPMN,
+                    Postman,
+                    SQL,
+                    Swagger / OpenAPI</p>
+            </div>
+
+            <div class="task-card card-7">
+                <span class="task-time">5 ay, həftədə 2 gün</span>
+                <img src="image/kursicon.png" alt="">
+                <h2>Digital Marketing</h2>
+                <p>
+                    Kontent,
+                    Meta Ads,
+                    Business Suite,
+                    Google Ads,
+                    LinkedIn Ads,
+                    SEO,
+                    Email Marketing
+                </p>
+            </div>
+
+            <div class="task-card card-8">
+                <span class="task-time">5 ay, həftədə 2 gün</span>
+                <img src="image/kursicon.png" alt="">
+                <h2>QA tester</h2>
+                <p>
+                    Jira,
+                    TestRail,
+                    Postman,
+                    SQL,
+                    Python,
+                    Selenium,
+                    Playwright,
+                    Git & GitHub,
+                    Pytest,
+                    Jenkins
+                </p>
+            </div>
+
+            <div class="task-card card-9">
+                <span class="task-time">8 ay, həftədə 3 gün</span>
+                <img src="image/kursicon.png" alt="">
+                <h2>Java Backend</h2>
+                <p>
+                    Java,
+                    Spring Boot,
+                    Hibernate / JPA,
+                    PostgreSQL,
+                    Rest,
+                    Docker,
+                    JUnit & Mockito,
+                    Maven
+                </p>
+            </div>
+
+            <div class="task-card card-10">
+                <span class="task-time">10 ay, həftədə 3 gün</span>
+                <img src="image/kursicon.png" alt="">
+                <h2>DevOps Engineering</h2>
+                <p> Foundation,
+                    Linux,
+                    Docker,
+                    Kubernetes,
+                    Jenkins,
+                    Terraform,
+                    Ansible,
+                    AWS,
+                    Prometheus və s.</p>
+            </div>
+        </section>
     </div>
-</header>
-<div class="container">
-    <h1 id="changingText">
-        Beynəlxalq Sertifikat əlçatmaz ola bilməz.
-    </h1>
-    <p>Pulsuz demo dərs ilə sına</p>
-    <button>Sınaq dərsinə yazıl</button>
-</div>
-<script>
-    const languageBtn = document.getElementById("languageBtn");
-    const languageMenu = document.getElementById("languageMenu");
-    const currentFlag = document.getElementById("currentFlag");
-    const options = document.querySelectorAll(".language-option");
 
-    languageBtn.addEventListener("click", (event) => {
-        event.stopPropagation();
-        languageMenu.classList.toggle("active");
-    });
+    <div class="container4">
+        <div class="big-title">
+            <h2 class="t1">Hansı müəllimlər sənə</h2>
+            <h2 class="t2">arzuladığın təhsili verəcək?</h2>
+        </div>
 
-    options.forEach(option => {
-        option.addEventListener("click", () => {
-            const selectedFlag = option.getAttribute("data-flag");
+        <div class="pictures">
+            <section class="team-section">
 
-        currentFlag.src = selectedFlag;
+                <div class="team-header">
+                    <div class="team-arrows">
+                        <button id="prevBtn">&#8249;</button>
+                        <button id="nextBtn">&#8250;</button>
+                    </div>
+                </div>
 
-        languageMenu.classList.remove("active");
-     });
-    });
+                <div class="team-container" id="teamContainer">
 
-    document.addEventListener("click", (event) => {
-        if (!event.target.closest(".language")) {
-            languageMenu.classList.remove("active");
+                    <div class="team-card">
+                        <img src="image/teacher1.png" alt="">
+                        <h3>Vahid Qasım, MBA</h3>
+                        <p>18 il təcrübəyə malik, 500-dən çox layihənin müəllifi.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="image/teacher2.png" alt="">
+                        <h3>Emin Rəsulzadə</h3>
+                        <p>5 ildən çox təcrübəyə malik mütəxəssis.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="image/teacher3.png" alt="">
+                        <h3>Tural Namazov</h3>
+                        <p>9 ildən çox marketinq təcrübəsinə malikdir.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="image/teacher4.png" alt="">
+                        <h3>Tərlan Məmmədli</h3>
+                        <p>Marketinq sahəsində 7 ilə yaxın təcrübəyə malikdir.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="image/teacher5.png" alt="">
+                        <h3>Rüstəm Əliyev</h3>
+                        <p>5 ildən çox təcrübəyə malik mütəxəssis.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="image/teacher6.png" alt="">
+                        <h3>Şəxs 6</h3>
+                        <p>Komanda üzvü haqqında məlumat.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="image/teacher7.png" alt="">
+                        <h3>Şəxs 7</h3>
+                        <p>Komanda üzvü haqqında məlumat.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="image/teacher8.png" alt="">
+                        <h3>Şəxs 8</h3>
+                        <p>Komanda üzvü haqqında məlumat.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="image/teacher9.png" alt="">
+                        <h3>Şəxs 9</h3>
+                        <p>Komanda üzvü haqqında məlumat.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="image/teacher10.png" alt="">
+                        <h3>Şəxs 10</h3>
+                        <p>Komanda üzvü haqqında məlumat.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="image/teacher11.png" alt="">
+                        <h3>Şəxs 11</h3>
+                        <p>Komanda üzvü haqqında məlumat.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="image/teacher12.png" alt="">
+                        <h3>Şəxs 12</h3>
+                        <p>Komanda üzvü haqqında məlumat.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="image/teacher13.png" alt="">
+                        <h3>Şəxs 13</h3>
+                        <p>Komanda üzvü haqqında məlumat.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="image/teacher14.png" alt="">
+                        <h3>Şəxs 14</h3>
+                        <p>Komanda üzvü haqqında məlumat.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="image/teacher15.png" alt="">
+                        <h3>Şəxs 15</h3>
+                        <p>Komanda üzvü haqqında məlumat.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="image/teacher16.png" alt="">
+                        <h3>Şəxs 16</h3>
+                        <p>Komanda üzvü haqqında məlumat.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="image/teacher17.png" alt="">
+                        <h3>Şəxs 17</h3>
+                        <p>Komanda üzvü haqqında məlumat.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="image/teacher18.png" alt="">
+                        <h3>Şəxs 18</h3>
+                        <p>Komanda üzvü haqqında məlumat.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+    </div>
+
+    <div class="container5">
+        <img src="image/reception.jpeg" alt="">
+    </div>
+
+    <div class="container6">
+
+        <div class="big-title2">
+            <h2 class="t3">Tələbələr bizim haqda</h2>
+            <h2 class="t4">nə düşünür?</h2>
+        </div>
+
+        <div class="videos">
+            <div class="video-card">
+                <iframe src="https://player.vimeo.com/video/1077569680?h=0e94e252e1"
+                    allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div class="video-card">
+                <iframe src="https://player.vimeo.com/video/1077609691?h=fdcf143a69"
+                    allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div class="video-card">
+                <iframe src="https://player.vimeo.com/video/1077609759?h=f8bb533646"
+                    allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div class="video-card">
+                <iframe src="https://player.vimeo.com/video/1077609817?h=2cd64bf757"
+                    allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </div>
+
+    <div class="container7">
+        <div class="big-title3">
+            <h2>Minlərlə uğurlu tələbənin</h2>
+            <h2>bizi seçmə səbəbləri nə idi?</h2>
+        </div>
+        <div class="white-cards"></div>
+    </div>
+
+    <script>
+        const languageBtn = document.getElementById("languageBtn");
+        const languageMenu = document.getElementById("languageMenu");
+        const currentFlag = document.getElementById("currentFlag");
+        const options = document.querySelectorAll(".language-option");
+
+        languageBtn.addEventListener("click", (event) => {
+            event.stopPropagation();
+            languageMenu.classList.toggle("active");
+        });
+
+        options.forEach(option => {
+            option.addEventListener("click", () => {
+                const selectedFlag = option.getAttribute("data-flag");
+
+                currentFlag.src = selectedFlag;
+
+                languageMenu.classList.remove("active");
+            });
+        });
+
+        document.addEventListener("click", (event) => {
+            if (!event.target.closest(".language")) {
+                languageMenu.classList.remove("active");
+            }
+        });
+
+
+
+        const changingText = document.getElementById("changingText");
+
+        const sentences = [
+            "Beynəlxalq Sertifikat əlçatmaz ola bilməz.",
+            "Dərəcəli Diplom fərqləndirməyə bilməz.",
+            "4000+ məzun yanılmış ola bilməz.",
+            "100% təcrübə zəmanəti təsadüf ola bilməz."
+        ];
+
+        let currentIndex = 0;
+
+        setInterval(() => {
+
+            changingText.classList.add("fade-out");
+
+            setTimeout(() => {
+
+                currentIndex++;
+
+                if (currentIndex >= sentences.length) {
+                    currentIndex = 0;
+                }
+
+                changingText.textContent = sentences[currentIndex];
+
+                changingText.classList.remove("fade-out");
+
+            }, 500);
+
+        }, 3000);
+
+
+        const teamContainer = document.getElementById("teamContainer");
+
+        const nextBtn = document.getElementById("nextBtn");
+        const prevBtn = document.getElementById("prevBtn");
+
+        function getCardWidth() {
+            const card = teamContainer.querySelector(".team-card");
+            return card.offsetWidth + 12;
         }
-    });
 
+        nextBtn.addEventListener("click", () => {
+            teamContainer.scrollBy({
+                left: getCardWidth(),
+                behavior: "smooth"
+            });
+        });
 
-
-const changingText = document.getElementById("changingText");
-
-const sentences = [
-    "Beynəlxalq Sertifikat əlçatmaz ola bilməz.",
-    "Dərəcəli Diplom fərqləndirməyə bilməz.",
-    "4000+ məzun yanılmış ola bilməz.",
-    "100% təcrübə zəmanəti təsadüf ola bilməz."
-];
-
-let currentIndex = 0;
-
-setInterval(() => {
-
-    changingText.classList.add("fade-out");
-
-    setTimeout(() => {
-
-        currentIndex++;
-
-        if (currentIndex >= sentences.length) {
-            currentIndex = 0;
-        }
-
-        changingText.textContent = sentences[currentIndex];
-
-        changingText.classList.remove("fade-out");
-
-    }, 500);
-
-}, 3000);
-
-</script>
+        prevBtn.addEventListener("click", () => {
+            teamContainer.scrollBy({
+                left: -getCardWidth(),
+                behavior: "smooth"
+            });
+        });
+    </script>
 </body>
+
 </html>
