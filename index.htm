@@ -389,11 +389,74 @@
 
     <div class="container7">
         <div class="big-title3">
-            <h2>Minlərlə uğurlu tələbənin</h2>
-            <h2>bizi seçmə səbəbləri nə idi?</h2>
+            <h2 class="t5">Minlərlə uğurlu tələbənin</h2>
+            <h2 class="t6">bizi seçmə səbəbləri nə idi?</h2>
         </div>
-        <div class="white-cards"></div>
+        <div class="white-cards">
+            <div class="slider-buttons">
+                <button id="prev">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+
+                <button id="next">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <div class="slider-wrapper">
+                <div class="slider-track" id="sliderTrack">
+
+                    <div class="slider-card">
+                        <img src="image/notebook.png" alt="">
+                        <h3>İnternshiplərə qəbul</h3>
+                    </div>
+
+                    <div class="slider-card">
+                        <img src="image/settings.png" alt="">
+                        <h3>Bootcamp sistemi</h3>
+                    </div>
+
+                    <div class="slider-card">
+                        <img src="image/cup.png" alt="">
+                        <h3>Dərəcəli diplom</h3>
+                    </div>
+
+                    <div class="slider-card">
+                        <img src="image/confirm.png" alt="">
+                        <h3>Lisenziyalı fəaliyyət</h3>
+                    </div>
+
+                    <div class="slider-card">
+                        <img src="image/day.png" alt="">
+                        <h3>24/7 açıq mərkəz</h3>
+                    </div>
+
+                    <div class="slider-card">
+                        <img src="image/book.png" alt="">
+                        <h3>Yeni imkanlar</h3>
+                    </div>
+
+                    <div class="slider-card">
+                        <img src="image/star.png" alt="">
+                        <h3>Təcrübəli müəllimlər</h3>
+                    </div>
+
+                    <div class="slider-card">
+                        <img src="image/graphic.png" alt="">
+                        <h3>Praktiki tədris</h3>
+                    </div>
+
+                    <div class="slider-card">
+                        <img src="image/iconteacher.png" alt="">
+                        <h3>Karyera dəstəyi</h3>
+                    </div>
+                </div>
+            </div>
+
+        </div>
     </div>
+
+    <div class="container8"></div>
 
     <script>
         const languageBtn = document.getElementById("languageBtn");
@@ -479,6 +542,80 @@
                 behavior: "smooth"
             });
         });
+
+
+
+
+        // CONTAINER 7 SLIDER
+
+        const container7Track = document.getElementById("sliderTrack");
+        const container7Next = document.getElementById("next");
+        const container7Prev = document.getElementById("prev");
+
+        let container7Index = 0;
+
+        function moveContainer7Slider() {
+
+            const container7Cards =
+                container7Track.querySelectorAll(".slider-card");
+
+            const container7CardWidth =
+                container7Cards[0].offsetWidth;
+
+            const container7Gap = 10;
+
+            const container7Wrapper =
+                container7Track.parentElement;
+
+            const container7MaxIndex = Math.max(
+                0,
+                Math.ceil(
+                    (container7Track.scrollWidth -
+                        container7Wrapper.clientWidth) /
+                    (container7CardWidth + container7Gap)
+                )
+            );
+
+            container7Index = Math.max(
+                0,
+                Math.min(container7Index, container7MaxIndex)
+            );
+
+            container7Track.style.transform =
+                `translateX(-${container7Index *
+                (container7CardWidth + container7Gap)}px)`;
+        }
+
+        // SAĞ OX
+
+        container7Next.addEventListener("click", function () {
+
+            container7Index++;
+
+            moveContainer7Slider();
+
+        });
+
+        // SOL OX
+
+        container7Prev.addEventListener("click", function () {
+
+            container7Index--;
+
+            moveContainer7Slider();
+
+        });
+
+        // RESPONSIVE
+
+        window.addEventListener("resize", function () {
+
+            moveContainer7Slider();
+
+        });
+
+        moveContainer7Slider();
+
     </script>
 </body>
 
